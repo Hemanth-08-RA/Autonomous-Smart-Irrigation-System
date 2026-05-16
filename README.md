@@ -68,10 +68,3 @@ This ensures efficient irrigation with minimum water wastage.
 
 ---
 
-# 🔌 Circuit Diagram
-
-<p align="center">
-<img src="images/Circit_Diagram.jpg" width="700"/>
-</p>
-
----
